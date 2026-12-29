@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+temp=$(mktemp)
+trap 'rm -f "$temp"' EXIT
+if nft list table inet sandbox_ingress >/dev/null 2>&1; then
+  printf 'delete table inet sandbox_ingress\n' >"$temp"
+fi
+cat >>"$temp" <<'EOF'
+table inet sandbox_ingress {
+ chain input {
+  type filter hook input priority -20; policy accept;
+  iifname "lo" tcp dport 17898 accept
+  # Replace eth0 and 192.0.2.20 with your router LAN interface and host LAN IP
+  iifname "eth0" ip saddr 192.0.2.20 tcp dport 17898 accept
+  tcp dport 17898 drop
+  udp dport 17898 drop
+ }
+}
+EOF
+nft -c -f "$temp"
+nft -f "$temp"

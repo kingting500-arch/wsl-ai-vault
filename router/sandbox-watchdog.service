@@ -1,0 +1,18 @@
+[Unit]
+Description=Sandbox dedicated egress health and relay refresh
+After=network-online.target sandbox-ingress.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/arizona-sandbox/sandbox-watchdog.py
+StateDirectory=sandbox-watchdog
+UMask=0077
+TimeoutStartSec=240
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/etc/arizona-sandbox
+ProtectHome=true
+PrivateTmp=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+MemoryMax=192M
+AmbientCapabilities=CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_RAW

@@ -1,0 +1,26 @@
+[Unit]
+Description=Dedicated Arizona Sandbox egress (independent of daily router)
+Requires=sandbox-ingress.service
+After=network-online.target sandbox-ingress.service
+Wants=network-online.target
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=sandbox-egress
+LoadCredential=config:/etc/arizona-sandbox/mihomo.yaml
+LoadCredential=relay:/etc/arizona-sandbox/relay.json
+ExecStartPre=/usr/bin/python3 /usr/local/lib/arizona-sandbox/refresh-relay.py %d/config %d/relay /var/lib/sandbox-egress/runtime.yaml
+ExecStart=/usr/bin/verge-mihomo -d /var/lib/sandbox-egress -f /var/lib/sandbox-egress/runtime.yaml
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+AmbientCapabilities=CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_RAW
+PrivateDevices=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+MemoryMax=192M
+[Install]
+WantedBy=multi-user.target

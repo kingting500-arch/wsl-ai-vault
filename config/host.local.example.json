@@ -1,0 +1,24 @@
+{
+  "bind_host": "127.0.0.1",
+  "port": 18100,
+  "allowed_clients": [
+    "127.0.0.1/32"
+  ],
+  "exchange_mode": "local-test",
+  "io_root": "./runtime/io",
+  "state_root": "./runtime",
+  "token_file": "./config/bridge.token",
+  "registry_file": "./config/registry.json",
+  "comfy_url": "http://127.0.0.1:8188",
+  "comfy_input": "C:/Tools/ComfyUI/input",
+  "comfy_output": "C:/Tools/ComfyUI/output",
+  "blender_executable": "C:/Program Files/Blender Foundation/Blender 4.5/blender.exe",
+  "comfy_root": "C:/Tools/ComfyUI",
+  "comfy_python": "C:/Tools/ComfyUI/.venv/Scripts/python.exe",
+  "openai_secret_file": "./config/openai.secret.local.json",
+  "openai_proxy_token_file": "./config/openai-proxy.token",
+  "tripo_secret_file": "./config/tripo.secret.local.json",
+  "tripo_proxy_token_file": "./config/tripo-proxy.token",
+  "gemini_secret_file": "./config/gemini.secret.local.json",
+  "gemini_proxy_token_file": "./config/gemini-proxy.token"
+}

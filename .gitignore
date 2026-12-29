@@ -1,0 +1,28 @@
+# Python virtual environments & caches
+.venv/
+.host-venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local secrets, tokens, and environment-specific configs
+config/*.local.json
+config/*.token
+.env
+.env.*
+*.dpapi.bin
+*.pem
+*.key
+
+# Runtime state, logs, backups, and WSL virtual disks
+runtime/
+staging/
+validation/
+claude-az/
+*.vhdx
+*.sqlite3
+*.log
+*.bak
+
+# Compiled desktop launcher binary (build via scripts/Build-SandboxLauncher.ps1)
+launcher/*.exe

@@ -1,0 +1,10 @@
+[Unit]
+Description=Check Sandbox dedicated egress every 20 seconds
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=20s
+AccuracySec=2s
+RandomizedDelaySec=2s
+Unit=sandbox-watchdog.service
+[Install]
+WantedBy=timers.target

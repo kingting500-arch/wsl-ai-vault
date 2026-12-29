@@ -1,0 +1,467 @@
+{
+  "comfyui": {
+    "minimax_h3_t2v": {
+      "file": "templates/minimax_h3_t2v.json",
+      "sha256": "371ff6899df75f7361962c61b59f6cb455e8aabd25ee1f3dd4bb68d8dbb7fc75",
+      "output_fields": [
+        [
+          "92",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {},
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A red sailboat on a calm pond.",
+          "target": [
+            "1",
+            "value"
+          ]
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "target": [
+            "133",
+            "value"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "129",
+            "noise_seed"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "max_length": 40,
+          "default": "16:9 (Widescreen)",
+          "target": [
+            "115",
+            "aspect_ratio"
+          ]
+        },
+        "megapixels": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 0.9,
+          "default": 0.5,
+          "target": [
+            "115",
+            "megapixels"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 8,
+          "default": 4,
+          "target": [
+            "124",
+            "steps"
+          ]
+        }
+      }
+    },
+    "minimax_h3_i2v": {
+      "file": "templates/minimax_h3_i2v.json",
+      "sha256": "5bc8b5283daa5bae4ef78b5662a2920215aa7428205906bbf60be2d12cef9a0d",
+      "output_fields": [
+        [
+          "92",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {
+        "image": [
+          "901",
+          "image"
+        ]
+      },
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A red sailboat on a calm pond.",
+          "target": [
+            "1",
+            "value"
+          ]
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 8,
+          "default": 4,
+          "target": [
+            "133",
+            "value"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "129",
+            "noise_seed"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "max_length": 40,
+          "default": "16:9 (Widescreen)",
+          "target": [
+            "115",
+            "aspect_ratio"
+          ]
+        },
+        "megapixels": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 0.9,
+          "default": 0.5,
+          "target": [
+            "115",
+            "megapixels"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 8,
+          "default": 4,
+          "target": [
+            "124",
+            "steps"
+          ]
+        }
+      }
+    },
+    "comfy_smoke": {
+      "file": "templates/comfy_smoke.json",
+      "sha256": "027ade5fdf9f434c50fdcbde0840460befeeb8ec4e8a1528c3b916f0b69ad4d3",
+      "output_fields": [
+        [
+          "2",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {},
+      "parameters": {}
+    },
+    "minimax_h3_image_t2i": {
+      "file": "templates/minimax_h3_image_t2i.json",
+      "sha256": "4fcf38c8c6d1bc3986563090b99b2d5db835ead66d9a546e7dd8a781c9d91d93",
+      "output_fields": [
+        [
+          "8",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {},
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A serene morning study desk by a sunlit window.",
+          "target": [
+            "4",
+            "prompt"
+          ]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 864,
+          "target": [
+            "4",
+            "width"
+          ]
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 1536,
+          "target": [
+            "4",
+            "height"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 12,
+          "default": 6,
+          "target": [
+            "6",
+            "steps"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "6",
+            "seed"
+          ]
+        }
+      }
+    },
+    "minimax_h3_image_edit": {
+      "file": "templates/minimax_h3_image_edit.json",
+      "sha256": "01fee2fc3f4042711507ba94e909be2518e5253d480420d9c56a6be6e04f11e8",
+      "output_fields": [
+        [
+          "8",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {
+        "image": [
+          "9",
+          "image"
+        ]
+      },
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A serene morning study desk by a sunlit window.",
+          "target": [
+            "4",
+            "prompt"
+          ]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 864,
+          "target": [
+            "4",
+            "width"
+          ]
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 1536,
+          "target": [
+            "4",
+            "height"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 12,
+          "default": 6,
+          "target": [
+            "6",
+            "steps"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "6",
+            "seed"
+          ]
+        }
+      }
+    },
+    "minimax_h3_image_edit_2ref": {
+      "file": "templates/minimax_h3_image_edit_2ref.json",
+      "sha256": "c22288a4f0b995b4994f84911795e9bad61d6915bbddc4ad14e08b41f97a6a14",
+      "output_fields": [
+        [
+          "8",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {
+        "image_1": [
+          "9",
+          "image"
+        ],
+        "image_2": [
+          "10",
+          "image"
+        ]
+      },
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A serene morning study desk by a sunlit window.",
+          "target": [
+            "4",
+            "prompt"
+          ]
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 864,
+          "target": [
+            "4",
+            "width"
+          ]
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2048,
+          "default": 1536,
+          "target": [
+            "4",
+            "height"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 12,
+          "default": 6,
+          "target": [
+            "6",
+            "steps"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "6",
+            "seed"
+          ]
+        }
+      }
+    },
+    "minimax_h3_audio_drive": {
+      "file": "templates/minimax_h3_audio_drive.json",
+      "sha256": "cb1e31d4890adf6039af9570c48279520dbc3a96ffb2a093b0ad7354ab611960",
+      "output_fields": [
+        [
+          "92",
+          "filename_prefix"
+        ]
+      ],
+      "input_files": {
+        "image": [
+          "901",
+          "image"
+        ],
+        "audio": [
+          "903",
+          "audio"
+        ]
+      },
+      "parameters": {
+        "prompt": {
+          "type": "string",
+          "max_length": 8000,
+          "default": "A red sailboat on a calm pond.",
+          "target": [
+            "1",
+            "value"
+          ]
+        },
+        "seconds": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 15,
+          "default": 8,
+          "target": [
+            "133",
+            "value"
+          ]
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "default": 42,
+          "target": [
+            "129",
+            "noise_seed"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "max_length": 40,
+          "default": "16:9 (Widescreen)",
+          "target": [
+            "115",
+            "aspect_ratio"
+          ]
+        },
+        "megapixels": {
+          "type": "number",
+          "minimum": 0.3,
+          "maximum": 0.9,
+          "default": 0.5,
+          "target": [
+            "115",
+            "megapixels"
+          ]
+        },
+        "steps": {
+          "type": "integer",
+          "minimum": 4,
+          "maximum": 8,
+          "default": 4,
+          "target": [
+            "124",
+            "steps"
+          ]
+        }
+      }
+    }
+  },
+  "blender": {
+    "optix_smoke": {
+      "file": "templates/optix_smoke.py",
+      "sha256": "0b7bf5885976f5ef04c092bfa0910da2ec722451057fafe7f10b666d022982dd",
+      "outputs": [
+        "render.png",
+        "scene.glb"
+      ],
+      "parameters": {
+        "resolution": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 512,
+          "default": 256
+        },
+        "samples": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64,
+          "default": 8
+        }
+      }
+    }
+  }
+}

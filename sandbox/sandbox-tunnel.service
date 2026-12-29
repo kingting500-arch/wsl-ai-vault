@@ -1,0 +1,20 @@
+[Unit]
+Description=Arizona Sandbox authenticated SOCKS TUN
+Requires=sandbox-firewall.service
+After=sandbox-firewall.service network.target
+[Service]
+User=tunnel
+Group=tunnel
+ExecStartPre=/usr/local/bin/sing-box check -c /etc/arizona-sandbox/sing-box.json
+ExecStart=/usr/local/bin/sing-box run -c /etc/arizona-sandbox/sing-box.json
+Restart=on-failure
+RestartSec=3
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+PrivateTmp=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+[Install]
+WantedBy=multi-user.target

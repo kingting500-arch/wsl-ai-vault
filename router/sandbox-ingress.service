@@ -1,0 +1,10 @@
+[Unit]
+Description=Restrict the dedicated Arizona Sandbox listener
+After=network-pre.target
+Before=sandbox-egress.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/sandbox-router-firewall
+RemainAfterExit=yes
+[Install]
+WantedBy=multi-user.target

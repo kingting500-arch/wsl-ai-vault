@@ -1,0 +1,13 @@
+[Unit]
+Description=Arizona Sandbox fail-closed network policy
+DefaultDependencies=no
+After=local-fs.target systemd-binfmt.service
+Before=network-pre.target sandbox-tunnel.service
+Wants=network-pre.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/sandbox-firewall
+RemainAfterExit=yes
+# No ExecStop flush: stopping a unit must leave the deny policy in place.
+[Install]
+WantedBy=multi-user.target
